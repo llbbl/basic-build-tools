@@ -5,6 +5,11 @@ packages:
   - webpack
   - esbuild
 
+# pnpm 9 reads these overrides from package.json. Keep both copies in sync.
+overrides:
+  renderkid@3.0.0>css-select: 7.0.0
+  renderkid@3.0.0>htmlparser2: 11.0.0
+
 onlyBuiltDependencies:
   - '@parcel/watcher'
   - '@swc/core'
