@@ -1,6 +1,12 @@
 {
   "name": "basic-build-tools",
   "private": true,
+  "pnpm": {
+    "overrides": {
+      "renderkid@3.0.0>css-select": "7.0.0",
+      "renderkid@3.0.0>htmlparser2": "11.0.0"
+    }
+  },
   "scripts": {
     "dev:vite": "pnpm --filter vite-basic-build dev",
     "dev:parcel": "pnpm --filter parcel-basic-build dev",
